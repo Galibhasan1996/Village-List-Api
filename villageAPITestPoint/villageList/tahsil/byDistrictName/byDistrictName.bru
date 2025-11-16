@@ -1,0 +1,22 @@
+meta {
+  name: byDistrictName
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{Common}}tahsil/getTahsilByDistrictName
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name":"Budaun"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

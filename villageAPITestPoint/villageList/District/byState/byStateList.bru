@@ -1,0 +1,16 @@
+meta {
+  name: byStateList
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{Common}}district/getDistrictByState/uttar pradesh
+  body: json
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

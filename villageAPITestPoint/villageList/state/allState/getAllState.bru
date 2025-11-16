@@ -1,0 +1,15 @@
+meta {
+  name: getAllState
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{Common}}state/getAllState
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

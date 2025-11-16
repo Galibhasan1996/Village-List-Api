@@ -1,0 +1,857 @@
+[
+    {
+        "districtName": "Agra",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Agra"
+    },
+    {
+        "districtName": "Agra",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bah"
+    },
+    {
+        "districtName": "Agra",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Etmadpur"
+    },
+    {
+        "districtName": "Agra",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Fatehabad"
+    },
+    {
+        "districtName": "Agra",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Kheragarh"
+    },
+    {
+        "districtName": "Agra",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Kiraoli"
+    },
+    {
+        "districtName": "Aligarh",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Atrauli"
+    },
+    {
+        "districtName": "Aligarh",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Gabhana"
+    },
+    {
+        "districtName": "Aligarh",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Iglas"
+    },
+    {
+        "districtName": "Aligarh",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Khair"
+    },
+    {
+        "districtName": "Aligarh",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Koil"
+    },
+    {
+        "districtName": "Allahabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Allahabad"
+    },
+    {
+        "districtName": "Allahabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bara"
+    },
+    {
+        "districtName": "Allahabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Handia"
+    },
+    {
+        "districtName": "Allahabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Karchhana"
+    },
+    {
+        "districtName": "Allahabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Koraon"
+    },
+    {
+        "districtName": "Allahabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Meja"
+    },
+    {
+        "districtName": "Allahabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Phulpur"
+    },
+    {
+        "districtName": "Allahabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Soraon"
+    },
+    {
+        "districtName": "Ambedkar Nagar",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Akbarpur"
+    },
+    {
+        "districtName": "Ambedkar Nagar",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Allapur"
+    },
+    {
+        "districtName": "Ambedkar Nagar",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bhiti"
+    },
+    {
+        "districtName": "Ambedkar Nagar",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Jalalpur"
+    },
+    {
+        "districtName": "Ambedkar Nagar",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Tanda"
+    },
+    {
+        "districtName": "Auraiya",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Auraiya"
+    },
+    {
+        "districtName": "Auraiya",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bidhuna"
+    },
+    {
+        "districtName": "Azamgarh",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Azamgarh"
+    },
+    {
+        "districtName": "Azamgarh",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Burhanpur"
+    },
+    {
+        "districtName": "Azamgarh",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Lalganj"
+    },
+    {
+        "districtName": "Azamgarh",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Mehnagar"
+    },
+    {
+        "districtName": "Azamgarh",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Nizamabad"
+    },
+    {
+        "districtName": "Azamgarh",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Phulpur"
+    },
+    {
+        "districtName": "Azamgarh",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Sagri"
+    },
+    {
+        "districtName": "Baghpat",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Baghpat"
+    },
+    {
+        "districtName": "Baghpat",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Baraut"
+    },
+    {
+        "districtName": "Baghpat",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Khekada"
+    },
+    {
+        "districtName": "Bahraich",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bahraich"
+    },
+    {
+        "districtName": "Bahraich",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Kaiserganj"
+    },
+    {
+        "districtName": "Bahraich",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Mahasi"
+    },
+    {
+        "districtName": "Bahraich",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Nanpara"
+    },
+    {
+        "districtName": "Ballia",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bairia"
+    },
+    {
+        "districtName": "Ballia",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Ballia"
+    },
+    {
+        "districtName": "Ballia",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bansdih"
+    },
+    {
+        "districtName": "Ballia",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Belthara Road"
+    },
+    {
+        "districtName": "Ballia",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Rasra"
+    },
+    {
+        "districtName": "Ballia",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Sikanderpur"
+    },
+    {
+        "districtName": "Balrampur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Balrampur"
+    },
+    {
+        "districtName": "Balrampur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Tulsipur"
+    },
+    {
+        "districtName": "Balrampur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Utraula"
+    },
+    {
+        "districtName": "Banda",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Atarra"
+    },
+    {
+        "districtName": "Banda",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Baberu"
+    },
+    {
+        "districtName": "Banda",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Banda"
+    },
+    {
+        "districtName": "Banda",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Naraini"
+    },
+    {
+        "districtName": "Bara Banki",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Fatehpur"
+    },
+    {
+        "districtName": "Bara Banki",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Haidergarh"
+    },
+    {
+        "districtName": "Bara Banki",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Nawabganj"
+    },
+    {
+        "districtName": "Bara Banki",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Ramnagar"
+    },
+    {
+        "districtName": "Bara Banki",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Ramsanehighat"
+    },
+    {
+        "districtName": "Bara Banki",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Sirauli Gauspur"
+    },
+    {
+        "districtName": "Bareilly",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Aonla"
+    },
+    {
+        "districtName": "Bareilly",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Baheri"
+    },
+    {
+        "districtName": "Bareilly",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bareilly"
+    },
+    {
+        "districtName": "Bareilly",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Faridpur"
+    },
+    {
+        "districtName": "Bareilly",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Meerganj"
+    },
+    {
+        "districtName": "Bareilly",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Nawabganj"
+    },
+    {
+        "districtName": "Basti",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Basti"
+    },
+    {
+        "districtName": "Basti",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bhanpur"
+    },
+    {
+        "districtName": "Basti",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Harraiya"
+    },
+    {
+        "districtName": "Basti",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Rudhauli"
+    },
+    {
+        "districtName": "Bijnor",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bijnor"
+    },
+    {
+        "districtName": "Bijnor",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Chandpur"
+    },
+    {
+        "districtName": "Bijnor",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Dhampur"
+    },
+    {
+        "districtName": "Bijnor",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Nagina"
+    },
+    {
+        "districtName": "Bijnor",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Najibabad"
+    },
+    {
+        "districtName": "Budaun",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bilsi"
+    },
+    {
+        "districtName": "Budaun",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bisauli"
+    },
+    {
+        "districtName": "Budaun",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Budaun"
+    },
+    {
+        "districtName": "Budaun",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Dataganj"
+    },
+    {
+        "districtName": "Budaun",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Gunnaur"
+    },
+    {
+        "districtName": "Budaun",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Sahaswan"
+    },
+    {
+        "districtName": "Bulandshahr",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Anupshahr"
+    },
+    {
+        "districtName": "Bulandshahr",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bulandshahr"
+    },
+    {
+        "districtName": "Bulandshahr",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Debai"
+    },
+    {
+        "districtName": "Bulandshahr",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Khurja"
+    },
+    {
+        "districtName": "Bulandshahr",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Shikarpur"
+    },
+    {
+        "districtName": "Bulandshahr",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Siana"
+    },
+    {
+        "districtName": "Bulandshahr",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Sikandrabad"
+    },
+    {
+        "districtName": "Chandauli",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Chakia"
+    },
+    {
+        "districtName": "Chandauli",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Chandauli"
+    },
+    {
+        "districtName": "Chandauli",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Sakaldiha"
+    },
+    {
+        "districtName": "Chitrakoot",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Karwi"
+    },
+    {
+        "districtName": "Chitrakoot",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Mau"
+    },
+    {
+        "districtName": "Deoria",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Barhaj"
+    },
+    {
+        "districtName": "Deoria",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bhatpar Rani"
+    },
+    {
+        "districtName": "Deoria",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Deoria"
+    },
+    {
+        "districtName": "Deoria",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Rudrapur"
+    },
+    {
+        "districtName": "Deoria",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Salempur"
+    },
+    {
+        "districtName": "Etah",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Aliganj"
+    },
+    {
+        "districtName": "Etah",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Etah"
+    },
+    {
+        "districtName": "Etah",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Jalesar"
+    },
+    {
+        "districtName": "Etawah",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bharthana"
+    },
+    {
+        "districtName": "Etawah",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Chakarnagar"
+    },
+    {
+        "districtName": "Etawah",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Etawah"
+    },
+    {
+        "districtName": "Etawah",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Jaswantnagar"
+    },
+    {
+        "districtName": "Etawah",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Saifai"
+    },
+    {
+        "districtName": "Faizabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bikapur"
+    },
+    {
+        "districtName": "Faizabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Faizabad"
+    },
+    {
+        "districtName": "Faizabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Milkipur"
+    },
+    {
+        "districtName": "Faizabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Rudauli"
+    },
+    {
+        "districtName": "Faizabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Sohawal"
+    },
+    {
+        "districtName": "Farrukhabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Amritpur"
+    },
+    {
+        "districtName": "Farrukhabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Farrukhabad"
+    },
+    {
+        "districtName": "Farrukhabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Kaimganj"
+    },
+    {
+        "districtName": "Fatehpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bindki"
+    },
+    {
+        "districtName": "Fatehpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Fatehpur"
+    },
+    {
+        "districtName": "Fatehpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Khaga"
+    },
+    {
+        "districtName": "Firozabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Firozabad"
+    },
+    {
+        "districtName": "Firozabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Jasrana"
+    },
+    {
+        "districtName": "Firozabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Shikohabad"
+    },
+    {
+        "districtName": "Firozabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Tundla"
+    },
+    {
+        "districtName": "Gautam Buddha Nagar",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Dadri"
+    },
+    {
+        "districtName": "Gautam Buddha Nagar",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Gautam Buddha Nagar"
+    },
+    {
+        "districtName": "Gautam Buddha Nagar",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Jewar"
+    },
+    {
+        "districtName": "Ghaziabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Garhmukteshwar"
+    },
+    {
+        "districtName": "Ghaziabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Ghaziabad"
+    },
+    {
+        "districtName": "Ghaziabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Hapur"
+    },
+    {
+        "districtName": "Ghaziabad",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Modinagar"
+    },
+    {
+        "districtName": "Ghazipur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Ghazipur"
+    },
+    {
+        "districtName": "Ghazipur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Jakhania"
+    },
+    {
+        "districtName": "Ghazipur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Mohammadabad"
+    },
+    {
+        "districtName": "Ghazipur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Saidpur"
+    },
+    {
+        "districtName": "Ghazipur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Zamania"
+    },
+    {
+        "districtName": "Gonda",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Colonelganj"
+    },
+    {
+        "districtName": "Gonda",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Gonda"
+    },
+    {
+        "districtName": "Gonda",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Mankapur"
+    },
+    {
+        "districtName": "Gonda",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Tarabganj"
+    },
+    {
+        "districtName": "Gorakhpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bansgaon"
+    },
+    {
+        "districtName": "Gorakhpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Campierganj"
+    },
+    {
+        "districtName": "Gorakhpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Chauri Chaura"
+    },
+    {
+        "districtName": "Gorakhpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Gola"
+    },
+    {
+        "districtName": "Gorakhpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Gorakhpur"
+    },
+    {
+        "districtName": "Gorakhpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Khajni"
+    },
+    {
+        "districtName": "Gorakhpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Sahjanwa"
+    },
+    {
+        "districtName": "Hamirpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Hamirpur"
+    },
+    {
+        "districtName": "Hamirpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Maudaha"
+    },
+    {
+        "districtName": "Hamirpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Rath"
+    },
+    {
+        "districtName": "Hamirpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Sarila"
+    },
+    {
+        "districtName": "Hardoi",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Bilgram"
+    },
+    {
+        "districtName": "Hardoi",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Hardoi"
+    },
+    {
+        "districtName": "Hardoi",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Sandila"
+    },
+    {
+        "districtName": "Hardoi",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Sawayajpur"
+    },
+    {
+        "districtName": "Hardoi",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Shahabad"
+    },
+    {
+        "districtName": "Jalaun",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Jalaun"
+    },
+    {
+        "districtName": "Jalaun",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Kalpi"
+    },
+    {
+        "districtName": "Jalaun",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Konch"
+    },
+    {
+        "districtName": "Jalaun",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Madhogarh"
+    },
+    {
+        "districtName": "Jalaun",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Orai"
+    },
+    {
+        "districtName": "Jaunpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Badlapur"
+    },
+    {
+        "districtName": "Jaunpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Jaunpur"
+    },
+    {
+        "districtName": "Jaunpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Kerakat"
+    },
+    {
+        "districtName": "Jaunpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Machhlishahr"
+    },
+    {
+        "districtName": "Jaunpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Mariahu"
+    },
+    {
+        "districtName": "Jaunpur",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Shahganj"
+    },
+    {
+        "districtName": "Jhansi",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Garautha"
+    },
+    {
+        "districtName": "Jhansi",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Jhansi"
+    },
+    {
+        "districtName": "Jhansi",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Mauranipur"
+    },
+    {
+        "districtName": "Jhansi",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Moth"
+    },
+    {
+        "districtName": "Jhansi",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Tahrauli"
+    },
+    {
+        "districtName": "Jyotiba Phule Nagar",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Amroha"
+    },
+    {
+        "districtName": "Jyotiba Phule Nagar",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Dhanaura"
+    },
+    {
+        "districtName": "Jyotiba Phule Nagar",
+        "stateName": "uttar pradesh",
+        "tahsilName": "Hasanpur"
+    }
+]

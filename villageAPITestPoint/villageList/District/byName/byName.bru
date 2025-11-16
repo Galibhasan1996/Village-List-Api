@@ -1,0 +1,22 @@
+meta {
+  name: byName
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{Common}}district/getByName
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name":"agra"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

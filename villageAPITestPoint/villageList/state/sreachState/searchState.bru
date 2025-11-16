@@ -1,0 +1,22 @@
+meta {
+  name: searchState
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{Common}}state/getSearchByState
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "stateName": "uttar pradesh"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

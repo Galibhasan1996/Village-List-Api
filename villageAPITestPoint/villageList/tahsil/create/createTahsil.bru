@@ -1,0 +1,24 @@
+meta {
+  name: createTahsil
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{Common}}tahsil/create
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "tahsilName": "",
+    "stateName": "uttar pradesh",
+    "districtName": ""
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

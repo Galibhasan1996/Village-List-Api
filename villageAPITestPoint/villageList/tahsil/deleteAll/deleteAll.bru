@@ -1,0 +1,16 @@
+meta {
+  name: deleteAll
+  type: http
+  seq: 1
+}
+
+delete {
+  url: {{Common}}tahsil/deleteAllTahsil
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

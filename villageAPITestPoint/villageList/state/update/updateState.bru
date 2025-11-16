@@ -1,0 +1,22 @@
+meta {
+  name: updateState
+  type: http
+  seq: 1
+}
+
+put {
+  url: {{Common}}state/update/690c49d10180b9723f3cbed9
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "stateName": "Rajasthan"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

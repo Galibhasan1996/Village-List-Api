@@ -1,0 +1,15 @@
+meta {
+  name: deleteAlldistrict
+  type: http
+  seq: 1
+}
+
+delete {
+  url: {{Common}}district/deleteAllDistrict
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
