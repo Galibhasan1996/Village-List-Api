@@ -1,3306 +1,919 @@
 [
     {
-        "Sl No": "1",
-        "villageName": "Adalpur Samdoo",
-        "villageCode": 117799,
+        "villageName": "Abhaypura",
+        "villageCode": 124607,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "2",
-        "villageName": "Adalpur Taj",
-        "villageCode": 118141,
+        "villageName": "Agra (CB)",
+        "villageCode": 800805,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "3",
-        "villageName": "Afzalpur",
-        "villageCode": 118138,
+        "villageName": "Agra (M Corp.)",
+        "villageCode": 800804,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "4",
-        "villageName": "Ahamadpur Devipura",
-        "villageCode": 118024,
+        "villageName": "Akbarpur",
+        "villageCode": 124649,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "5",
-        "villageName": "Aharoi",
-        "villageCode": 117933,
+        "villageName": "Akola",
+        "villageCode": 124618,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "6",
-        "villageName": "Aiwajabad",
-        "villageCode": 117923,
+        "villageName": "Albatia",
+        "villageCode": 124602,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "7",
-        "villageName": "Akbarpur Majra Karondi",
-        "villageCode": 117973,
+        "villageName": "Anguthi",
+        "villageCode": 124591,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "8",
-        "villageName": "Akbarpur Patti",
-        "villageCode": 117897,
+        "villageName": "Artauni (CT)",
+        "villageCode": 124689,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "9",
-        "villageName": "Akbarpur Sakinya",
-        "villageCode": 117944,
+        "villageName": "Azizpur (CT)",
+        "villageCode": 124697,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "10",
-        "villageName": "Alampur Kainch",
-        "villageCode": 117855,
+        "villageName": "Babarpur Ehtmali",
+        "villageCode": 124579,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "11",
-        "villageName": "Alehdadpur Kalan",
-        "villageCode": 117904,
+        "villageName": "Babarpur Mustkil",
+        "villageCode": 124580,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "12",
-        "villageName": "Alehodadpur Khurd",
-        "villageCode": 117987,
+        "villageName": "Bad",
+        "villageCode": 124626,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "13",
-        "villageName": "Alimohammadpur",
-        "villageCode": 118061,
+        "villageName": "Bagda",
+        "villageCode": 124634,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "14",
-        "villageName": "Alipur Chamarwa",
-        "villageCode": 117824,
+        "villageName": "Bahenta",
+        "villageCode": 124645,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "15",
-        "villageName": "Alipur Khurd",
-        "villageCode": 118134,
+        "villageName": "Bain Khera",
+        "villageCode": 124612,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "16",
-        "villageName": "Alipura Mazra Kaimukhiya",
-        "villageCode": 117825,
+        "villageName": "Bainpur Mustkil",
+        "villageCode": 124575,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "17",
-        "villageName": "Amera",
-        "villageCode": 118152,
+        "villageName": "Baipur Ehtmali",
+        "villageCode": 124578,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "18",
-        "villageName": "Amroha (Khas)",
-        "villageCode": 117985,
+        "villageName": "Bajhera",
+        "villageCode": 124644,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "19",
-        "villageName": "Amroha (NPP)",
-        "villageCode": 800702,
+        "villageName": "Balhera",
+        "villageCode": 124606,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "20",
-        "villageName": "Apraula Maybag",
-        "villageCode": 117901,
+        "villageName": "Bamrauli Ahir",
+        "villageCode": 124604,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "21",
-        "villageName": "Asawar",
-        "villageCode": 118032,
+        "villageName": "Bamrauli Katara",
+        "villageCode": 124661,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "22",
-        "villageName": "Aseypur Natthan Ganwari",
-        "villageCode": 117864,
+        "villageName": "Barara",
+        "villageCode": 124599,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "23",
-        "villageName": "Asgaripur Joya",
-        "villageCode": 118074,
+        "villageName": "Barauli Ahir",
+        "villageCode": 124635,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "24",
-        "villageName": "Ashafpur Faizganj",
-        "villageCode": 118186,
+        "villageName": "Barauli Gujar",
+        "villageCode": 124682,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "25",
-        "villageName": "Atairana",
-        "villageCode": 117978,
+        "villageName": "Basai",
+        "villageCode": 124665,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "26",
-        "villageName": "Atrasi",
-        "villageCode": 118021,
+        "villageName": "Basua Nagla",
+        "villageCode": 124600,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "27",
-        "villageName": "Aurangabad",
-        "villageCode": 118182,
+        "villageName": "Bhahai",
+        "villageCode": 124623,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "28",
-        "villageName": "Awwalpur",
-        "villageCode": 117879,
+        "villageName": "Bhandai",
+        "villageCode": 124620,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "29",
-        "villageName": "Badoniya",
-        "villageCode": 117996,
+        "villageName": "Bichpuri",
+        "villageCode": 124588,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "30",
-        "villageName": "Badshahpur",
-        "villageCode": 117853,
+        "villageName": "Bijhamai",
+        "villageCode": 124664,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "31",
-        "villageName": "Bagarpur Emma",
-        "villageCode": 117980,
+        "villageName": "Bilahani",
+        "villageCode": 124679,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "32",
-        "villageName": "Bagarpur Kalan",
-        "villageCode": 117909,
+        "villageName": "Bisarna",
+        "villageCode": 124687,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "33",
-        "villageName": "Bahadurpur Khurd",
-        "villageCode": 117911,
+        "villageName": "Bishara Kalan",
+        "villageCode": 124646,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "34",
-        "villageName": "Bahlolpur",
-        "villageCode": 117946,
+        "villageName": "Bishari Bhand",
+        "villageCode": 124683,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "35",
-        "villageName": "Bakaina",
-        "villageCode": 117819,
+        "villageName": "Brahmnagar",
+        "villageCode": 124650,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "36",
-        "villageName": "Bakipur",
-        "villageCode": 117809,
+        "villageName": "Budhana Ehtmali",
+        "villageCode": 124667,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "37",
-        "villageName": "Banskheri",
-        "villageCode": 117851,
+        "villageName": "Budhana Mustkil",
+        "villageCode": 124668,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "38",
-        "villageName": "Barkhera Rajput",
-        "villageCode": 118086,
+        "villageName": "Budhera",
+        "villageCode": 124660,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "39",
-        "villageName": "Barkhera Sadat",
-        "villageCode": 117859,
+        "villageName": "Chak Vi Chor Nagaria",
+        "villageCode": 124632,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "40",
-        "villageName": "Baserataga",
-        "villageCode": 117796,
+        "villageName": "Chamrauli",
+        "villageCode": 124633,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "41",
-        "villageName": "Basipur",
-        "villageCode": 118039,
+        "villageName": "Chauhatna",
+        "villageCode": 124589,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "42",
-        "villageName": "Bastapur",
-        "villageCode": 117803,
+        "villageName": "Dayalbagh (NP)",
+        "villageCode": 800802,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "43",
-        "villageName": "Beebra Kalan",
-        "villageCode": 117832,
+        "villageName": "Dehtora (CT)",
+        "villageCode": 124690,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "44",
-        "villageName": "Beebra Khurd",
-        "villageCode": 117816,
+        "villageName": "Deoretha (CT)",
+        "villageCode": 124693,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "45",
-        "villageName": "Beelna (CT)",
-        "villageCode": 118195,
+        "villageName": "Deori",
+        "villageCode": 124642,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "46",
-        "villageName": "Bemanpuri Urf Bamaniya",
-        "villageCode": 117952,
+        "villageName": "Dhamota",
+        "villageCode": 124688,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "47",
-        "villageName": "Bhatpura Sakainiya",
-        "villageCode": 117943,
+        "villageName": "Dhanauli (CT)",
+        "villageCode": 124698,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "48",
-        "villageName": "Bhawalapur Mafi",
-        "villageCode": 118190,
+        "villageName": "Digner",
+        "villageCode": 124648,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "49",
-        "villageName": "Bhera Bharatpur",
-        "villageCode": 117917,
+        "villageName": "Etmadpur Madra",
+        "villageCode": 124673,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "50",
-        "villageName": "Bhikampur Munda",
-        "villageCode": 118084,
+        "villageName": "Gamari",
+        "villageCode": 124609,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "51",
-        "villageName": "Bijra",
-        "villageCode": 117791,
+        "villageName": "Gangraua",
+        "villageCode": 124643,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "52",
-        "villageName": "Buderana",
-        "villageCode": 117930,
+        "villageName": "Garhsani",
+        "villageCode": 124596,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "53",
-        "villageName": "Budhanpur Sarak",
-        "villageCode": 118157,
+        "villageName": "Gutla",
+        "villageCode": 124639,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "54",
-        "villageName": "Burhanpur Mafi",
-        "villageCode": 117795,
+        "villageName": "Hingot Kheria",
+        "villageCode": 124662,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "55",
-        "villageName": "Chak Alahdipur",
-        "villageCode": 117893,
+        "villageName": "Ikthara",
+        "villageCode": 124663,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "56",
-        "villageName": "Chak Allipur",
-        "villageCode": 118133,
+        "villageName": "Islampur",
+        "villageCode": 124656,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "57",
-        "villageName": "Chak Aproula",
-        "villageCode": 117889,
+        "villageName": "Itaura",
+        "villageCode": 124628,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "58",
-        "villageName": "Chak Bagwani",
-        "villageCode": 117983,
+        "villageName": "Jakhoda",
+        "villageCode": 124605,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "59",
-        "villageName": "Chak Bahadur Khurd",
-        "villageCode": 117912,
+        "villageName": "Janara",
+        "villageCode": 124684,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "60",
-        "villageName": "Chak Beelna",
-        "villageCode": 117786,
+        "villageName": "Jarua Katra",
+        "villageCode": 124613,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "61",
-        "villageName": "Chak Bijra",
-        "villageCode": 117792,
+        "villageName": "Jaupura",
+        "villageCode": 124585,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "62",
-        "villageName": "Chak Chhavi",
-        "villageCode": 117966,
+        "villageName": "Kaboolpur",
+        "villageCode": 124625,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "63",
-        "villageName": "Chak Deeppur",
-        "villageCode": 118153,
+        "villageName": "Kahrai",
+        "villageCode": 124640,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "64",
-        "villageName": "Chak Dendera",
-        "villageCode": 118104,
+        "villageName": "Kakrari",
+        "villageCode": 124641,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "65",
-        "villageName": "Chak Dhanaura Urf Muradnagar",
-        "villageCode": 118063,
+        "villageName": "Kakua",
+        "villageCode": 124621,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "66",
-        "villageName": "Chak Dhanauri Aheer",
-        "villageCode": 118065,
+        "villageName": "Kalal Kheria",
+        "villageCode": 124658,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "67",
-        "villageName": "Chak Dhawari",
-        "villageCode": 117871,
+        "villageName": "Kalika Nagla",
+        "villageCode": 124637,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "68",
-        "villageName": "Chak Dheeka Nagla",
-        "villageCode": 117838,
+        "villageName": "Kalwari (CT)",
+        "villageCode": 124692,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "69",
-        "villageName": "Chak Faridpur Afjalpur",
-        "villageCode": 118067,
+        "villageName": "Karmana Ehtmali",
+        "villageCode": 124666,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "70",
-        "villageName": "Chak Gajasthal",
-        "villageCode": 117858,
+        "villageName": "Karmana Mustkil",
+        "villageCode": 124669,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "71",
-        "villageName": "Chak Garmal",
-        "villageCode": 117984,
+        "villageName": "Kaulakha (CT)",
+        "villageCode": 124695,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "72",
-        "villageName": "Chak Ibraheempur",
-        "villageCode": 117875,
+        "villageName": "Khal",
+        "villageCode": 124615,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "73",
-        "villageName": "Chak Isa Pur Urf Isasarai",
-        "villageCode": 117850,
+        "villageName": "Khallauwa",
+        "villageCode": 124598,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "74",
-        "villageName": "Chak Jalalpur",
-        "villageCode": 118132,
+        "villageName": "Khaspur Ehtmali",
+        "villageCode": 124583,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "75",
-        "villageName": "Chak Janpur",
-        "villageCode": 118176,
+        "villageName": "Khaspur Mustkil",
+        "villageCode": 124584,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "76",
-        "villageName": "Chak Kainch",
-        "villageCode": 117854,
+        "villageName": "Khera Bhagor",
+        "villageCode": 124610,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "77",
-        "villageName": "Chak Kalilet",
-        "villageCode": 118169,
+        "villageName": "Kuan Khera",
+        "villageCode": 124671,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "78",
-        "villageName": "Chak Mahmood",
-        "villageCode": 117974,
+        "villageName": "Kundol",
+        "villageCode": 124685,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "79",
-        "villageName": "Chak Majhaula",
-        "villageCode": 118130,
+        "villageName": "Kuthawati",
+        "villageCode": 124627,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "80",
-        "villageName": "Chak Mehmoodpur",
-        "villageCode": 117856,
+        "villageName": "Lakavali",
+        "villageCode": 124657,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "81",
-        "villageName": "Chak Nagli Asdullahpur",
-        "villageCode": 118097,
+        "villageName": "Lakhanpur",
+        "villageCode": 124573,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "82",
-        "villageName": "Chak Payanti Urf Gauspur",
-        "villageCode": 118150,
+        "villageName": "Lalau",
+        "villageCode": 124616,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "83",
-        "villageName": "Chak Rustampur Badohiya",
-        "villageCode": 117993,
+        "villageName": "Laramada",
+        "villageCode": 124592,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "84",
-        "villageName": "Chak Rustampur Urf Roshanpur",
-        "villageCode": 117843,
+        "villageName": "Lodhai",
+        "villageCode": 124652,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "85",
-        "villageName": "Chak Saddoo",
-        "villageCode": 117924,
+        "villageName": "Mahua Khera",
+        "villageCode": 124672,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "86",
-        "villageName": "Chak Shakria",
-        "villageCode": 117788,
+        "villageName": "Malpura",
+        "villageCode": 124608,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "87",
-        "villageName": "Chak Shonali",
-        "villageCode": 118115,
+        "villageName": "Manghatai",
+        "villageCode": 124587,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "88",
-        "villageName": "Chak Suratpur",
-        "villageCode": 118093,
+        "villageName": "Mankenda",
+        "villageCode": 124617,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "89",
-        "villageName": "Chak Tikiya",
-        "villageCode": 118078,
+        "villageName": "Mayapura",
+        "villageCode": 124659,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "90",
-        "villageName": "Chak Usmanpur",
-        "villageCode": 117903,
+        "villageName": "Mehra Naharganj",
+        "villageCode": 124681,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "91",
-        "villageName": "Chakbikani",
-        "villageCode": 117936,
+        "villageName": "Midhakur",
+        "villageCode": 124594,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "92",
-        "villageName": "Chakiya",
-        "villageCode": 117945,
+        "villageName": "Mohammadpur",
+        "villageCode": 124574,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "93",
-        "villageName": "Chakmilak Fatehpur Ganwari",
-        "villageCode": 117862,
+        "villageName": "Mundhera",
+        "villageCode": 124614,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "94",
-        "villageName": "Chakpandki",
-        "villageCode": 118052,
+        "villageName": "Nadauta",
+        "villageCode": 124686,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "95",
-        "villageName": "Chakwaraspur",
-        "villageCode": 118136,
+        "villageName": "Nagla Nathu",
+        "villageCode": 124655,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "96",
-        "villageName": "Chandnagar",
-        "villageCode": 117971,
+        "villageName": "Nainana Jat (CT)",
+        "villageCode": 124699,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "97",
-        "villageName": "Chaubakih Kamalpur",
-        "villageCode": 118046,
+        "villageName": "Nainana-Brahman (CT)",
+        "villageCode": 124696,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "98",
-        "villageName": "Chaudharpur",
-        "villageCode": 118160,
+        "villageName": "Nanpur",
+        "villageCode": 124593,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "99",
-        "villageName": "Chauhra Urf Mathuranagar",
-        "villageCode": 117910,
+        "villageName": "Naubari",
+        "villageCode": 124638,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "100",
-        "villageName": "Chhabi",
-        "villageCode": 117965,
+        "villageName": "Nauphari",
+        "villageCode": 124653,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "101",
-        "villageName": "Chotipura",
-        "villageCode": 118011,
+        "villageName": "Pachgain Khera",
+        "villageCode": 124630,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "102",
-        "villageName": "Chubka",
-        "villageCode": 118110,
+        "villageName": "Patholi (CT)",
+        "villageCode": 124691,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "103",
-        "villageName": "Dabka",
-        "villageCode": 117962,
+        "villageName": "Patti Pachgain",
+        "villageCode": 124631,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "104",
-        "villageName": "Dahaikwara",
-        "villageCode": 117830,
+        "villageName": "Pawawali",
+        "villageCode": 124654,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "105",
-        "villageName": "Daidera",
-        "villageCode": 118102,
+        "villageName": "Pinani Ramnagar",
+        "villageCode": 124619,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "106",
-        "villageName": "Danpur",
-        "villageCode": 118041,
+        "villageName": "Rajrai",
+        "villageCode": 124636,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "107",
-        "villageName": "Daryapur",
-        "villageCode": 118118,
+        "villageName": "Rampura",
+        "villageCode": 124622,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "108",
-        "villageName": "Dasipur",
-        "villageCode": 118055,
+        "villageName": "Rohta (CT)",
+        "villageCode": 124694,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "109",
-        "villageName": "Daud Sarai",
-        "villageCode": 117884,
+        "villageName": "Sadarban",
+        "villageCode": 124590,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "110",
-        "villageName": "Daulatpur Majra Mali Khera",
-        "villageCode": 118124,
+        "villageName": "Sahara",
+        "villageCode": 124595,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "111",
-        "villageName": "Deeppur",
-        "villageCode": 118149,
+        "villageName": "Saimari",
+        "villageCode": 124629,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "112",
-        "villageName": "Dehranikat Amroha",
-        "villageCode": 117880,
+        "villageName": "Salemabad",
+        "villageCode": 124624,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "113",
-        "villageName": "Dehri Khurram",
-        "villageCode": 117827,
+        "villageName": "Samogar Ehtmali",
+        "villageCode": 124675,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "114",
-        "villageName": "Deori Urf Hadipur",
-        "villageCode": 118177,
+        "villageName": "Samogar Mustkil",
+        "villageCode": 124674,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "115",
-        "villageName": "Devipur",
-        "villageCode": 117954,
+        "villageName": "Sargan Khera",
+        "villageCode": 124677,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "116",
-        "villageName": "Devipura Urfdhana Nagla",
-        "villageCode": 118125,
+        "villageName": "Sarvatpur",
+        "villageCode": 124678,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "117",
-        "villageName": "Dhakia",
-        "villageCode": 118156,
+        "villageName": "Shyamo",
+        "villageCode": 124651,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "118",
-        "villageName": "Dhakka",
-        "villageCode": 117899,
+        "villageName": "Sikandarpur Ehtmali",
+        "villageCode": 124581,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "119",
-        "villageName": "Dhaktora",
-        "villageCode": 117979,
+        "villageName": "Sikandarpur Mustkil",
+        "villageCode": 124582,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "120",
-        "villageName": "Dhanaura Aheer",
-        "villageCode": 118064,
+        "villageName": "Siroli",
+        "villageCode": 124611,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "121",
-        "villageName": "Dhanora Urf Murad Nagar",
-        "villageCode": 118099,
+        "villageName": "Sucheta",
+        "villageCode": 124601,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "122",
-        "villageName": "Dhawari",
-        "villageCode": 117870,
+        "villageName": "Sujgai",
+        "villageCode": 124647,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "123",
-        "villageName": "Dhela Nagla",
-        "villageCode": 118105,
+        "villageName": "Sunari",
+        "villageCode": 124586,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "124",
-        "villageName": "Didauli",
-        "villageCode": 118116,
+        "villageName": "Sutendi",
+        "villageCode": 124597,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "125",
-        "villageName": "Doolapur Sant Prasad",
-        "villageCode": 118006,
+        "villageName": "Swami Ehtmali",
+        "villageCode": 124577,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "126",
-        "villageName": "Durgpur",
-        "villageCode": 118003,
+        "villageName": "Swami Mustkil",
+        "villageCode": 124576,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "127",
-        "villageName": "Ebrahimpur Urf Bhabanipur",
-        "villageCode": 118048,
+        "villageName": "Swamibagh (NP)",
+        "villageCode": 800803,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "128",
-        "villageName": "Emnipur",
-        "villageCode": 118165,
+        "villageName": "Tanora Noorpur Ehtmali",
+        "villageCode": 124676,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "129",
-        "villageName": "Fairdabad Urf Nasirpur",
-        "villageCode": 118069,
+        "villageName": "Tanora Nurpur Mustkil",
+        "villageCode": 124680,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "130",
-        "villageName": "Fareedpur Ghosi",
-        "villageCode": 117885,
+        "villageName": "Tapara",
+        "villageCode": 124603,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     },
     {
-        "Sl No": "131",
-        "villageName": "Farid Purimma",
-        "villageCode": 117789,
+        "villageName": "Tora",
+        "villageCode": 124670,
         "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "132",
-        "villageName": "Faridpur Afzalpur",
-        "villageCode": 118068,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "133",
-        "villageName": "Faridpur Nikat Rajabpur",
-        "villageCode": 118012,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "134",
-        "villageName": "Farraspura",
-        "villageCode": 118072,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "135",
-        "villageName": "Fatehpur Abbu",
-        "villageCode": 118189,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "136",
-        "villageName": "Fatehpur Mafi",
-        "villageCode": 118076,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "137",
-        "villageName": "Fatehpur Majra Jiwai",
-        "villageCode": 118158,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "138",
-        "villageName": "Fathepur Mazra Gajasthal",
-        "villageCode": 117846,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "139",
-        "villageName": "Faudapur",
-        "villageCode": 117976,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "140",
-        "villageName": "Fazalpur",
-        "villageCode": 117887,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "141",
-        "villageName": "Gaffarpur",
-        "villageCode": 117981,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "142",
-        "villageName": "Gajana",
-        "villageCode": 117906,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "143",
-        "villageName": "Gajasthal",
-        "villageCode": 117847,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "144",
-        "villageName": "Gangadaspur",
-        "villageCode": 118148,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "145",
-        "villageName": "Gazraulla Prabhuban",
-        "villageCode": 118031,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "146",
-        "villageName": "Ghansoor Bamaniya",
-        "villageCode": 117953,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "147",
-        "villageName": "Ghansoorpur Santprasad",
-        "villageCode": 118005,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "148",
-        "villageName": "Ghee Ka Nagla",
-        "villageCode": 117839,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "149",
-        "villageName": "Gulariya",
-        "villageCode": 117986,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "150",
-        "villageName": "Hadipur Kalan",
-        "villageCode": 117877,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "151",
-        "villageName": "Hafeezpur",
-        "villageCode": 117852,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "152",
-        "villageName": "Haibatipur Urf Haibatpur",
-        "villageCode": 117815,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "153",
-        "villageName": "Haibatpur",
-        "villageCode": 117995,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "154",
-        "villageName": "Hakampur",
-        "villageCode": 118009,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "155",
-        "villageName": "Haqdadpur",
-        "villageCode": 117902,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "156",
-        "villageName": "Haryana",
-        "villageCode": 118073,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "157",
-        "villageName": "Hasampur",
-        "villageCode": 117935,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "158",
-        "villageName": "Hasan Sarai",
-        "villageCode": 118029,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "159",
-        "villageName": "Amroha Kalan",
-        "villageCode": 118194,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "160",
-        "villageName": "Amroha Katiya",
-        "villageCode": 117961,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "161",
-        "villageName": "Hashampuri",
-        "villageCode": 117814,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "162",
-        "villageName": "Hatowa",
-        "villageCode": 118114,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "163",
-        "villageName": "Hazarpur",
-        "villageCode": 117940,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "164",
-        "villageName": "Heshampur",
-        "villageCode": 117800,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "165",
-        "villageName": "Husainpur Majra Manakjoori",
-        "villageCode": 118142,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "166",
-        "villageName": "Husainpur Nikat Burhanpur Mafi",
-        "villageCode": 117798,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "167",
-        "villageName": "Husainpur Nikat Zirki",
-        "villageCode": 117867,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "168",
-        "villageName": "Hussainpur Near Mallikkhera",
-        "villageCode": 118060,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "169",
-        "villageName": "Ibraheempur Abad",
-        "villageCode": 117868,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "170",
-        "villageName": "Ibraheempur(Ghairabad)",
-        "villageCode": 117878,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "171",
-        "villageName": "Ikonda",
-        "villageCode": 118049,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "172",
-        "villageName": "Int Ka Radha",
-        "villageCode": 118028,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "173",
-        "villageName": "Isapur",
-        "villageCode": 117828,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "174",
-        "villageName": "Jabbarpur",
-        "villageCode": 117807,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "175",
-        "villageName": "Jabda",
-        "villageCode": 117913,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "176",
-        "villageName": "Jabdi",
-        "villageCode": 117842,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "177",
-        "villageName": "Jagga Nagla",
-        "villageCode": 118107,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "178",
-        "villageName": "Jagwa Kala",
-        "villageCode": 118016,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "179",
-        "villageName": "Jagwa Khurd",
-        "villageCode": 118017,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "180",
-        "villageName": "Jalalabad Majra Sunpura",
-        "villageCode": 117964,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "181",
-        "villageName": "Jalalpur Dhana",
-        "villageCode": 118135,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "182",
-        "villageName": "Jalalpur Majra Sinora",
-        "villageCode": 118090,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "183",
-        "villageName": "Jalalpur Narayan",
-        "villageCode": 117873,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "184",
-        "villageName": "Jalalpur Umar",
-        "villageCode": 118050,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "185",
-        "villageName": "Jaleelpur Baqqal",
-        "villageCode": 117956,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "186",
-        "villageName": "Jamalpur Khalsa",
-        "villageCode": 117872,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "187",
-        "villageName": "Jamalpur Majra Nili Khera",
-        "villageCode": 118092,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "188",
-        "villageName": "Jamanpur Emnipur",
-        "villageCode": 118023,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "189",
-        "villageName": "Jamuna Khas",
-        "villageCode": 117822,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "190",
-        "villageName": "Jirki",
-        "villageCode": 117918,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "191",
-        "villageName": "Jiwai",
-        "villageCode": 118159,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "192",
-        "villageName": "Joj Khera",
-        "villageCode": 118038,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "193",
-        "villageName": "Joya",
-        "villageCode": 118071,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "194",
-        "villageName": "Joya (NP)",
-        "villageCode": 800703,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "195",
-        "villageName": "Kailbakri",
-        "villageCode": 117797,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "196",
-        "villageName": "Kailsa",
-        "villageCode": 118108,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "197",
-        "villageName": "Kaimukhiya",
-        "villageCode": 117817,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "198",
-        "villageName": "Kakrali",
-        "villageCode": 118187,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "199",
-        "villageName": "Kala Khera",
-        "villageCode": 118081,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "200",
-        "villageName": "Kala Khera Urf Kalal Khera",
-        "villageCode": 118035,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "201",
-        "villageName": "Kalali",
-        "villageCode": 118000,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "202",
-        "villageName": "Kalampur Urf Kamalpur",
-        "villageCode": 117802,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "203",
-        "villageName": "Kalilet",
-        "villageCode": 118168,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "204",
-        "villageName": "Kamalpur Khalsa",
-        "villageCode": 117801,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "205",
-        "villageName": "Kamalpur Zaid",
-        "villageCode": 118188,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "206",
-        "villageName": "Kanker Khera",
-        "villageCode": 117869,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "207",
-        "villageName": "Kanpura",
-        "villageCode": 118085,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "208",
-        "villageName": "Kapasi",
-        "villageCode": 118184,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "209",
-        "villageName": "Karanpur",
-        "villageCode": 118151,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "210",
-        "villageName": "Karar Nagar Urf Karapur",
-        "villageCode": 118131,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "211",
-        "villageName": "Karaundi",
-        "villageCode": 117969,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "212",
-        "villageName": "Karhat Urf Ramhut",
-        "villageCode": 118174,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "213",
-        "villageName": "Kasampur Majara Alrasi",
-        "villageCode": 118020,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "214",
-        "villageName": "Kasampur Nikat Kalali",
-        "villageCode": 117991,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "215",
-        "villageName": "Katai",
-        "villageCode": 118145,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "216",
-        "villageName": "Kayampur Urf Kararnagar",
-        "villageCode": 117804,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "217",
-        "villageName": "Kazi Sarai Urf Kanker Sarai",
-        "villageCode": 118101,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "218",
-        "villageName": "Kazipura Sadat",
-        "villageCode": 117860,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "219",
-        "villageName": "Keshopur",
-        "villageCode": 118122,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "220",
-        "villageName": "Khalakpur Khurd",
-        "villageCode": 117988,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "221",
-        "villageName": "Khanpur Majra Nanakjoori",
-        "villageCode": 118144,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "222",
-        "villageName": "Khanpur Taga",
-        "villageCode": 117820,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "223",
-        "villageName": "Kharkhunda Aazam",
-        "villageCode": 118185,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "224",
-        "villageName": "Khata",
-        "villageCode": 117997,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "225",
-        "villageName": "Khaya Mafi",
-        "villageCode": 118193,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "226",
-        "villageName": "Khempur",
-        "villageCode": 117958,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "227",
-        "villageName": "Khera",
-        "villageCode": 117888,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "228",
-        "villageName": "Khetapur Jahangeerpur",
-        "villageCode": 117882,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "229",
-        "villageName": "Khidmatpur",
-        "villageCode": 117834,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "230",
-        "villageName": "Koobi",
-        "villageCode": 117990,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "231",
-        "villageName": "Kothipura",
-        "villageCode": 117949,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "232",
-        "villageName": "Kua Kheda",
-        "villageCode": 118043,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "233",
-        "villageName": "Kumhariya",
-        "villageCode": 117959,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "234",
-        "villageName": "Kuri",
-        "villageCode": 117914,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "235",
-        "villageName": "Kutubpur Hameedpur",
-        "villageCode": 117813,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "236",
-        "villageName": "Lakarhat",
-        "villageCode": 117826,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "237",
-        "villageName": "Laloo Nagla",
-        "villageCode": 117927,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "238",
-        "villageName": "Lambiya",
-        "villageCode": 118030,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "239",
-        "villageName": "Latifpur",
-        "villageCode": 117836,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "240",
-        "villageName": "Lodhipur Banjara",
-        "villageCode": 118167,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "241",
-        "villageName": "Madhwa Mafi",
-        "villageCode": 117977,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "242",
-        "villageName": "Mahua",
-        "villageCode": 117932,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "243",
-        "villageName": "Majeedpur Atairana",
-        "villageCode": 118010,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "244",
-        "villageName": "Majhauli",
-        "villageCode": 118128,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "245",
-        "villageName": "Majhola Khurd",
-        "villageCode": 118129,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "246",
-        "villageName": "Majoo Pura",
-        "villageCode": 118100,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "247",
-        "villageName": "Makanpur",
-        "villageCode": 118040,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "248",
-        "villageName": "Makanpur Syad Kasba",
-        "villageCode": 118002,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "249",
-        "villageName": "Makhdoompur",
-        "villageCode": 117892,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "250",
-        "villageName": "Malipur",
-        "villageCode": 118139,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "251",
-        "villageName": "Malli Khera Urf Shahbaj Pur",
-        "villageCode": 118066,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "252",
-        "villageName": "Manakjoori",
-        "villageCode": 118137,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "253",
-        "villageName": "Mangupura",
-        "villageCode": 117982,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "254",
-        "villageName": "Masoodpur",
-        "villageCode": 118058,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "255",
-        "villageName": "Maumayachak",
-        "villageCode": 117939,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "256",
-        "villageName": "Mauri Jat",
-        "villageCode": 118173,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "257",
-        "villageName": "Md.Niket Rajabpur",
-        "villageCode": 118018,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "258",
-        "villageName": "Meera Sarai",
-        "villageCode": 118062,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "259",
-        "villageName": "Meerpur",
-        "villageCode": 118075,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "260",
-        "villageName": "Milak Beekni",
-        "villageCode": 117934,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "261",
-        "villageName": "Milak Fathepur Gawari",
-        "villageCode": 117863,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "262",
-        "villageName": "Milak Mohamdi",
-        "villageCode": 118001,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "263",
-        "villageName": "Milak Muneempur",
-        "villageCode": 117998,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "264",
-        "villageName": "Milak Sahupura",
-        "villageCode": 117967,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "265",
-        "villageName": "Mithanpur Kalan",
-        "villageCode": 117806,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "266",
-        "villageName": "Mithanpur Majra Mili Kheri",
-        "villageCode": 118091,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "267",
-        "villageName": "Mohammadi Mafi",
-        "villageCode": 117823,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "268",
-        "villageName": "Mohammadpur Bhoorao",
-        "villageCode": 117895,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "269",
-        "villageName": "Mohammadpur Jati",
-        "villageCode": 117896,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "270",
-        "villageName": "Mohammadpur Mazra",
-        "villageCode": 117793,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "271",
-        "villageName": "Mohammadpurabu Saidpur",
-        "villageCode": 117951,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "272",
-        "villageName": "Mohanpur Shumali",
-        "villageCode": 117821,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "273",
-        "villageName": "Mohanpur Zanib Janubi",
-        "villageCode": 118004,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "274",
-        "villageName": "Moonda Imma",
-        "villageCode": 118154,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "275",
-        "villageName": "Mouammadpur Nawada",
-        "villageCode": 118057,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "276",
-        "villageName": "Mubarakpur Barkalan",
-        "villageCode": 117810,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "277",
-        "villageName": "Mubarakpur Joya",
-        "villageCode": 118008,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "278",
-        "villageName": "Mubarakpur Kalan",
-        "villageCode": 117808,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "279",
-        "villageName": "Mubarakpur Noori",
-        "villageCode": 118191,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "280",
-        "villageName": "Mujaffarpur Patti",
-        "villageCode": 118171,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "281",
-        "villageName": "Munawwar Pur",
-        "villageCode": 117857,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "282",
-        "villageName": "Munawwarpur Urf Muneempur",
-        "villageCode": 117928,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "283",
-        "villageName": "Muneemnagar Urf Muneempur",
-        "villageCode": 117841,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "284",
-        "villageName": "Muneempur Waispur",
-        "villageCode": 118103,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "285",
-        "villageName": "Muzahidpur Urf Zahidpur",
-        "villageCode": 118077,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "286",
-        "villageName": "Nagla Kalan",
-        "villageCode": 118036,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "287",
-        "villageName": "Nagli Asdullahpur",
-        "villageCode": 118098,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "288",
-        "villageName": "Nagli Meeranshah",
-        "villageCode": 118126,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "289",
-        "villageName": "Nagli Sheikh",
-        "villageCode": 117845,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "290",
-        "villageName": "Naipura",
-        "villageCode": 118027,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "291",
-        "villageName": "Naloo Khurd",
-        "villageCode": 117921,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "292",
-        "villageName": "Nanak Nagli",
-        "villageCode": 117829,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "293",
-        "villageName": "Nanehda Alhyarpur",
-        "villageCode": 117948,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "294",
-        "villageName": "Nanhera Rajput",
-        "villageCode": 118089,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "295",
-        "villageName": "Naraini",
-        "villageCode": 117970,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "296",
-        "villageName": "Narangpur",
-        "villageCode": 118007,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "297",
-        "villageName": "Narayanpur",
-        "villageCode": 117835,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "298",
-        "villageName": "Nartho",
-        "villageCode": 118183,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "299",
-        "villageName": "Naser Nagla",
-        "villageCode": 117861,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "300",
-        "villageName": "Naugawan Sadat",
-        "villageCode": 117790,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "301",
-        "villageName": "Naugawan Sadat (NP)",
-        "villageCode": 800701,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "302",
-        "villageName": "Naurahan",
-        "villageCode": 117919,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "303",
-        "villageName": "Naurangipur",
-        "villageCode": 118180,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "304",
-        "villageName": "Nazarpur Kalan",
-        "villageCode": 117865,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "305",
-        "villageName": "Nazarpur Khurd",
-        "villageCode": 117926,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "306",
-        "villageName": "Nazarpur Rajput",
-        "villageCode": 118094,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "307",
-        "villageName": "Nijampur Saidahi",
-        "villageCode": 117960,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "308",
-        "villageName": "Nilikheri",
-        "villageCode": 118155,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "309",
-        "villageName": "Nizam Nagla",
-        "villageCode": 118044,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "310",
-        "villageName": "Nizampur Garbi",
-        "villageCode": 117886,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "311",
-        "villageName": "Pachkaura Meherban Ali",
-        "villageCode": 118120,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "312",
-        "villageName": "Paigamberpur Urf Shahpur",
-        "villageCode": 118175,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "313",
-        "villageName": "Painti Kalan",
-        "villageCode": 118179,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "314",
-        "villageName": "Paithwipur Khurd",
-        "villageCode": 117849,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "315",
-        "villageName": "Palauia",
-        "villageCode": 118083,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "316",
-        "villageName": "Pandki",
-        "villageCode": 118053,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "317",
-        "villageName": "Panjoo Sarai",
-        "villageCode": 117874,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "318",
-        "villageName": "Pantajia",
-        "villageCode": 117876,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "319",
-        "villageName": "Papari",
-        "villageCode": 117942,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "320",
-        "villageName": "Papsara",
-        "villageCode": 117999,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "321",
-        "villageName": "Patei Khalsa",
-        "villageCode": 118095,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "322",
-        "villageName": "Pattiraipur Kalan",
-        "villageCode": 117925,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "323",
-        "villageName": "Peelakund",
-        "villageCode": 117891,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "324",
-        "villageName": "Peli Chauhan",
-        "villageCode": 117831,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "325",
-        "villageName": "Phoolpur Adalpur",
-        "villageCode": 117955,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "326",
-        "villageName": "Pilak Sarai",
-        "villageCode": 117922,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "327",
-        "villageName": "Pipleeghosi Khurd",
-        "villageCode": 117915,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "328",
-        "villageName": "Prithvipur Kalan",
-        "villageCode": 118166,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "329",
-        "villageName": "Puranpur",
-        "villageCode": 118111,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "330",
-        "villageName": "Qasampur Jat",
-        "villageCode": 118172,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "331",
-        "villageName": "Qasampur Maiv",
-        "villageCode": 117920,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "332",
-        "villageName": "Raghunathpur",
-        "villageCode": 118123,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "333",
-        "villageName": "Raipur Kalan",
-        "villageCode": 117931,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "334",
-        "villageName": "Raipur Khurd Urf Sehzadpur",
-        "villageCode": 118025,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "335",
-        "villageName": "Rajabpur",
-        "villageCode": 118014,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "336",
-        "villageName": "Rajaqpur",
-        "villageCode": 117898,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "337",
-        "villageName": "Rampur Ghana",
-        "villageCode": 118056,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "338",
-        "villageName": "Rampur Junnardar",
-        "villageCode": 117890,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "339",
-        "villageName": "Rampur Safedbag",
-        "villageCode": 117818,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "340",
-        "villageName": "Rasoolpur Ganwari",
-        "villageCode": 117866,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "341",
-        "villageName": "Rasoolpur Goojar",
-        "villageCode": 118112,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "342",
-        "villageName": "Rasoolpur Majra Atrasi",
-        "villageCode": 118019,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "343",
-        "villageName": "Rasoolpur Majra Majhauli",
-        "villageCode": 118127,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "344",
-        "villageName": "Raypur Khurd",
-        "villageCode": 118054,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "345",
-        "villageName": "Sabj Allipur",
-        "villageCode": 117907,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "346",
-        "villageName": "Sadullapur",
-        "villageCode": 117937,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "347",
-        "villageName": "Sahanazpur Kalan",
-        "villageCode": 118013,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "348",
-        "villageName": "Sahaspur Alinagar",
-        "villageCode": 118147,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "349",
-        "villageName": "Sahidpur",
-        "villageCode": 117908,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "350",
-        "villageName": "Saidabad",
-        "villageCode": 118033,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "351",
-        "villageName": "Saidpur Imma",
-        "villageCode": 117916,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "352",
-        "villageName": "Saidpur Khalsa",
-        "villageCode": 118096,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "353",
-        "villageName": "Saithli",
-        "villageCode": 118080,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "354",
-        "villageName": "Sakarpur Samaspur",
-        "villageCode": 118015,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "355",
-        "villageName": "Salamatpur",
-        "villageCode": 118045,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "356",
-        "villageName": "Salarpur Khalsa",
-        "villageCode": 117994,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "357",
-        "villageName": "Salarpur Mafi",
-        "villageCode": 118082,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "358",
-        "villageName": "Saleempur Nawada",
-        "villageCode": 118161,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "359",
-        "villageName": "Salempur Hemnagar",
-        "villageCode": 118051,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "360",
-        "villageName": "Salimpur Majra Atrasi",
-        "villageCode": 118022,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "361",
-        "villageName": "Sandalpur",
-        "villageCode": 117989,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "362",
-        "villageName": "Sarifpura Majra Sinora",
-        "villageCode": 118088,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "363",
-        "villageName": "Sarkara Kamal",
-        "villageCode": 118034,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "364",
-        "villageName": "Sarkarhi Mundi",
-        "villageCode": 118042,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "365",
-        "villageName": "Sarkari Aziz",
-        "villageCode": 118037,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "366",
-        "villageName": "Sekhupura Majra Karaudi",
-        "villageCode": 117968,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "367",
-        "villageName": "Shadipur",
-        "villageCode": 117840,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "368",
-        "villageName": "Shadra Urf Faiyaznagar",
-        "villageCode": 118026,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "369",
-        "villageName": "Shahjadpur",
-        "villageCode": 117811,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "370",
-        "villageName": "Shahpur Farraspur",
-        "villageCode": 118070,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "371",
-        "villageName": "Shahzadpur Khurd",
-        "villageCode": 118106,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "372",
-        "villageName": "Shakria",
-        "villageCode": 117787,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "373",
-        "villageName": "Sharfuddinpur",
-        "villageCode": 117881,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "374",
-        "villageName": "Shaunali",
-        "villageCode": 118113,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "375",
-        "villageName": "Shekhapura Imma",
-        "villageCode": 117883,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "376",
-        "villageName": "Shekhupur Mafi",
-        "villageCode": 118192,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "377",
-        "villageName": "Shekhupura Goojar",
-        "villageCode": 118109,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "378",
-        "villageName": "Shyampur",
-        "villageCode": 118059,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "379",
-        "villageName": "Sihali",
-        "villageCode": 117975,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "380",
-        "villageName": "Sihali Narayan",
-        "villageCode": 117947,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "381",
-        "villageName": "Sikandarpur",
-        "villageCode": 117929,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "382",
-        "villageName": "Sinaura Jalalabad",
-        "villageCode": 118087,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "383",
-        "villageName": "Sirsa Khumar",
-        "villageCode": 118119,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "384",
-        "villageName": "Sirsa Manihar",
-        "villageCode": 118170,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "385",
-        "villageName": "Sirsa Mohan",
-        "villageCode": 118181,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "386",
-        "villageName": "Sirsajat",
-        "villageCode": 117805,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "387",
-        "villageName": "Siwora",
-        "villageCode": 118117,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "388",
-        "villageName": "Sondala Faridpur",
-        "villageCode": 117950,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "389",
-        "villageName": "Sudanpur",
-        "villageCode": 117992,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "390",
-        "villageName": "Sultanpur Iantazam Alikhan",
-        "villageCode": 117941,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "391",
-        "villageName": "Sultanpur Jahoor Hasan",
-        "villageCode": 117812,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "392",
-        "villageName": "Sunpura",
-        "villageCode": 117963,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "393",
-        "villageName": "Tajpur",
-        "villageCode": 117844,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "394",
-        "villageName": "Takhatpur",
-        "villageCode": 117900,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "395",
-        "villageName": "Tarapur",
-        "villageCode": 117794,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "396",
-        "villageName": "Tarupur Awwal",
-        "villageCode": 118164,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "397",
-        "villageName": "Tarupur Doyam",
-        "villageCode": 118162,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "398",
-        "villageName": "Telipura Mafi",
-        "villageCode": 118140,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "399",
-        "villageName": "Tikiya",
-        "villageCode": 118079,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "400",
-        "villageName": "Tohafapur",
-        "villageCode": 118047,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "401",
-        "villageName": "Toor",
-        "villageCode": 117837,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "402",
-        "villageName": "Ukasi",
-        "villageCode": 117938,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "403",
-        "villageName": "Umar Mohammadpur",
-        "villageCode": 118143,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "404",
-        "villageName": "Umarpur",
-        "villageCode": 118121,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "405",
-        "villageName": "Umri Sadat",
-        "villageCode": 117957,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "406",
-        "villageName": "Umrijanib Garb",
-        "villageCode": 117972,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "407",
-        "villageName": "Usmanpur",
-        "villageCode": 117905,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "408",
-        "villageName": "Wajidpur",
-        "villageCode": 118178,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "409",
-        "villageName": "Waraspur Kalan",
-        "villageCode": 118163,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "410",
-        "villageName": "Waraspur Majra Katai",
-        "villageCode": 118146,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "411",
-        "villageName": "Yahiyapur",
-        "villageCode": 117894,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "412",
-        "villageName": "Yaqoobpur",
-        "villageCode": 117833,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
-    },
-    {
-        "Sl No": "413",
-        "villageName": "Yusufpur Kainch",
-        "villageCode": 117848,
-        "stateName": "uttar pradesh",
-        "districtName": "Jyotiba Phule Nagar",
-        "tahsilName": "Amroha"
+        "districtName": "agra",
+        "tahsilName": "agra"
     }
 ]
